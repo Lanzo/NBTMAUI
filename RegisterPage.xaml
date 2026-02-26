@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp3.RegisterPage"
+             Title="RegisterPage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label
+            Text="Create a new account"
+            FontSize="20"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+        <Border
+            StrokeShape="RoundRectangle 10"
+            BackgroundColor="LightGray"
+            Padding="10"
+            Margin="20">
+            <Entry Placeholder="Username" />
+        </Border>
+        <Label Text="Enter your password" 
+           FontSize="12" 
+           HorizontalOptions="End" 
+           VerticalOptions="Center" 
+           Margin="0,5,0,0" />
+
+        <Entry Placeholder="Password" 
+               IsPassword="True" 
+               Margin="0,5,0,0" />
+
+        <Border Stroke="AliceBlue"
+            StrokeShape="RoundRectangle 10"
+            BackgroundColor="LightGray"
+            Padding="10"
+            Margin="20">
+            <Entry Placeholder="Confirm Password" IsPassword="True" />
+        </Border>
+        <Label Text="Confirm your password" 
+           FontSize="12" 
+           HorizontalOptions="End" 
+           VerticalOptions="Center" 
+           Margin="0,5,0,0" />
+        <Entry Placeholder="Confirm Password" 
+               IsPassword="True" 
+               Margin="0,5,0,0" />
+        <Button Text="Register" 
+                BackgroundColor="#007ACC" 
+                TextColor="White" 
+                FontAttributes="Bold" 
+                CornerRadius="5" 
+                Padding="10,5" 
+                Margin="20" />
+        <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+            <Label Text="Already have an account?" />
+            <Button Text="Login" 
+                    BackgroundColor="Transparent" 
+                    TextColor="#007ACC" 
+                    FontAttributes="Bold" 
+                    Padding="0" 
+                    Margin="5,0,0,0" />
+        </StackLayout>
+        
+    </VerticalStackLayout>
+</ContentPage>
